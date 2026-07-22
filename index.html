@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISTQB CT-AI Mind Maps</title>
+<style>
+:root{--bg1:#081120;--bg2:#101b37;--text:#e5eefc;--muted:#97a8c7;--accent:#7c3aed;--accent2:#06b6d4}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Arial,sans-serif;color:var(--text);background:radial-gradient(circle at top left,rgba(124,58,237,.35),transparent 30%),radial-gradient(circle at top right,rgba(6,182,212,.22),transparent 28%),linear-gradient(160deg,var(--bg1),var(--bg2))}
+.wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px}
+.panel{width:min(1180px,100%);padding:34px;border:1px solid rgba(255,255,255,.08);border-radius:28px;background:linear-gradient(180deg,rgba(15,23,42,.88),rgba(10,16,30,.92));box-shadow:0 28px 80px rgba(0,0,0,.35);backdrop-filter:blur(10px)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+h1{margin:18px 0 10px;font-size:clamp(34px,5vw,58px);line-height:1.02}
+.sub{max-width:860px;color:var(--muted);font-size:16px;line-height:1.7;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{position:relative;overflow:hidden;display:block;padding:22px 22px 20px;border-radius:22px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.04));text-decoration:none;color:var(--text);transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.2);box-shadow:0 16px 36px rgba(0,0,0,.22);background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.06))}
+.card:before{content:'';position:absolute;inset:auto -40px -60px auto;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.35),transparent 70%)}
+.card:nth-child(2n):before{background:radial-gradient(circle,rgba(6,182,212,.3),transparent 70%)}
+.kicker{display:inline-block;margin-bottom:10px;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.08);font-size:12px;color:#cdd9f4}
+.title{font-size:22px;font-weight:800;margin:0 0 10px}
+.desc{margin:0;color:var(--muted);line-height:1.65}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:10px 14px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:white;font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;color:var(--muted);font-size:13px}
+.meta span{padding:8px 10px;border:1px solid rgba(255,255,255,.09);border-radius:999px;background:rgba(255,255,255,.04)}
+@media (max-width:760px){.panel{padding:22px}.grid{grid-template-columns:1fr}.title{font-size:20px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="panel">
+    <div class="eyebrow">ISTQB CT-AI v2.0</div>
+    <h1>Mind Map Chapters</h1>
+    <p class="sub">Open any chapter from this single GitHub Pages index. All page text is in English.</p>
+    <div class="grid">
+      <a class="card" href="chapter1.html"><div class="kicker">Chapter 1</div><div class="title">Introduction to Artificial Intelligence</div><p class="desc">AI basics, machine learning, deep learning, neural networks, applications, and risks.</p><div class="cta">Open Chapter 1</div></a>
+      <a class="card" href="chapter2.html"><div class="kicker">Chapter 2</div><div class="title">Quality Characteristics for AI-Based Systems</div><p class="desc">Quality characteristics, acceptance criteria, and AI-specific testing considerations.</p><div class="cta">Open Chapter 2</div></a>
+      <a class="card" href="chapter3.html"><div class="kicker">Chapter 3</div><div class="title">Machine Learning</div><p class="desc">Core ML concepts, learning types, workflow, and common risks.</p><div class="cta">Open Chapter 3</div></a>
+      <a class="card" href="chapter4.html"><div class="kicker">Chapter 4</div><div class="title">Machine Learning Data</div><p class="desc">Data sources, quality, preparation, splits, and governance.</p><div class="cta">Open Chapter 4</div></a>
+      <a class="card" href="chapter5.html"><div class="kicker">Chapter 5</div><div class="title">ML Functional Performance Metrics</div><p class="desc">Confusion matrix, accuracy, precision, recall, F1, thresholds, and interpretation.</p><div class="cta">Open Chapter 5</div></a>
+      <a class="card" href="chapter6.html"><div class="kicker">Chapter 6</div><div class="title">Neural Networks and Testing</div><p class="desc">Network basics, testing challenges, observability, and mitigation controls.</p><div class="cta">Open Chapter 6</div></a>
+      <a class="card" href="chapter7.html"><div class="kicker">Chapter 7</div><div class="title">Testing AI-Based Systems</div><p class="desc">Testing approaches, generative AI, test levels, strategy, and oracles.</p><div class="cta">Open Chapter 7</div></a>
+      <a class="card" href="chapter8.html"><div class="kicker">Chapter 8</div><div class="title">Test Environments for AI-Based Systems</div><p class="desc">Environment setup, data handling, logging, parity, and release readiness.</p><div class="cta">Open Chapter 8</div></a>
+      <a class="card" href="chapter9.html"><div class="kicker">Chapter 9</div><div class="title">Using AI for Testing</div><p class="desc">AI support for test design, creation, review, analysis, and governance.</p><div class="cta">Open Chapter 9</div></a>
+    </div>
+    <div class="meta"><span>chapter1.html</span><span>chapter2.html</span><span>chapter3.html</span><span>chapter4.html</span><span>chapter5.html</span><span>chapter6.html</span><span>chapter7.html</span><span>chapter8.html</span><span>chapter9.html</span></div>
+  </section>
+</main>
+</body>
+</html>
